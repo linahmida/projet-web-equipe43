@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion et inscription — BanqueDuTemps</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== Partie commune : en-tête (identique sur les 5 pages) ===== -->
+    <header>
+        <a href="index.html" id="logo"><img src="images/logo1.png.webp" alt="Logo sablier BanqueDuTemps" title="BanqueDuTemps">Banque<strong>Du</strong>Temps</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="seances.html">Séances</a></li>
+                <li><a href="tuteurs.html">Tuteurs</a></li>
+                <li><a href="compte.html">Mon compte</a></li>
+                <li><a href="connexion.html" class="bouton-nav actif">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="pageConnexion">
+        <div class="acces-grille">
+        <!-- ===== Partie Connexion (P1) ===== -->
+        <section class="boite-formulaire petite">
+            <h1>🔐 Bon retour parmi nous</h1>
+            <p>Connecte-toi pour retrouver ton solde d'heures.</p>
+
+            <div class="zone-formulaire" id="zoneFormulaire">
+                <form id="formConnexion" action="compte.html" method="post">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@esen.tn" autofocus required>
+
+                    <label for="motdepasse">Mot de passe</label>
+                    <div class="champ-elastique" id="champElastique">
+                        <input type="password" id="motdepasse" name="motdepasse" placeholder="Au moins 6 caractères" required>
+                        <!-- Ligne élastique sous le champ -->
+                        <svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+                            <path id="ligne" d="M 0 0 Q 50 0 100 0"/>
+                        </svg>
+                        <div id="points" aria-hidden="true"></div>
+                    </div>
+                    <p id="conseil" aria-live="polite"></p>
+
+                    <p><input type="checkbox" id="souvenir" name="souvenir"> <label for="souvenir" class="inline">Se souvenir de moi</label></p>
+
+                    <div class="boutons-formulaire">
+                        <button type="submit" class="bouton">Se connecter</button>
+                        <button type="reset" class="bouton secondaire">Effacer</button>
+                    </div>
+                </form>
+                <div class="anneau" aria-hidden="true">✓</div>
+            </div>
+
+            <p id="msgConnexion" class="message" aria-live="polite"></p>
+
+            <p class="petit-texte">Pas encore de compte ? <a href="#inscription">Inscris-toi ici</a> : tu reçois <strong>2 heures offertes</strong> pour commencer.</p>
+            <p class="petit-texte"><a href="index.html">← Retour</a></p>
+        </section>
+
+        <!-- ===== Partie Inscription (P2) ===== -->
+        <section id="inscription">
+
+          <h2>✨ Ouvrir mon compte d'heures</h2>
+
+          <p>
+            Ton compte démarre avec <strong>2 heures offertes</strong>.
+            Ensuite, c'est <em>toi</em> qui le remplis !
+          </p>
+
+          <p>
+            <span class="rouge">
+              Tous les champs marqués d'une étoile sont obligatoires.
+            </span>
+            <br>
+            Prends ton temps pour bien remplir le formulaire.
+          </p>
+
+          <p>
+            <a href="#formulaire">Aller directement au formulaire</a>
+          </p>
+
+          <form id="formulaire" action="#" method="post" novalidate>
+
+            <!-- PARTIE 1 : IDENTITE -->
+
+            <fieldset>
+
+              <legend>1. Qui es-tu ?</legend>
+
+              <div class="champ">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" placeholder="Ex : Ayari" required>
+                <span class="erreur" id="erreurNom"></span>
+              </div>
+
+              <div class="champ">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Ex : Wiem" required>
+                <span class="erreur" id="erreurPrenom"></span>
+              </div>
+
+              <div class="champ">
+                <label for="emailInscription">E-mail *</label>
+                <input type="email" id="emailInscription" name="email" placeholder="exemple@esen.tn" required>
+                <span class="erreur" id="erreurEmail"></span>
+              </div>
+
+              <div class="champ">
+                <label for="tel">Téléphone *</label>
+                <input type="tel" id="tel" name="tel" placeholder="8 chiffres" required>
+                <span class="erreur" id="erreurTelephone"></span>
+              </div>
+
+              <div class="champ">
+                <label for="naissance">Date de naissance *</label>
+                <input type="date" id="naissance" name="naissance" required>
+                <span class="erreur" id="erreurDate"></span>
+              </div>
+
+              <div class="champ">
+                <label for="niveau">Niveau d'études</label>
+                <select id="niveau" name="niveau">
+                  <option value="L1">L1</option>
+                  <option value="L2" selected>L2</option>
+                  <option value="L3">L3</option>
+                  <option value="M1">M1</option>
+                  <option value="M2">M2</option>
+                </select>
+              </div>
+
+              <div class="champ" id="blocGenre">
+
+                <p><strong>Genre *</strong></p>
+
+                <input type="radio" id="femme" name="genre" value="Femme">
+                <label for="femme">Femme</label>
+
+                <input type="radio" id="homme" name="genre" value="Homme">
+                <label for="homme">Homme</label>
+
+                <span class="erreur" id="erreurGenre"></span>
+
+              </div>
+
+            </fieldset>
+
+
+            <!-- PARTIE 2 : OBJECTIFS ET MATIERES -->
+
+            <fieldset>
+
+              <legend>2. Que veux-tu faire ?</legend>
+
+              <div class="champ">
+
+                <input type="radio" id="apprendre" name="objectif" value="apprendre">
+                <label for="apprendre">Surtout apprendre</label>
+
+                <input type="radio" id="donner" name="objectif" value="donner">
+                <label for="donner">Surtout donner des cours</label>
+
+                <input type="radio" id="deux" name="objectif" value="deux" checked>
+                <label for="deux">Les deux</label>
+
+              </div>
+
+              <fieldset id="blocInterets">
+
+                <legend>
+                  Les matières que je <strong>maîtrise</strong>
+                  (je peux les enseigner) :
+                  <span id="compteur">1</span> cochée(s)
+                </legend>
+
+                <input type="checkbox" id="maths" name="matieres" value="Maths" class="matiere">
+                <label for="maths">Maths</label>
+
+                <input type="checkbox" id="stats" name="matieres" value="Statistiques" class="matiere">
+                <label for="stats">Statistiques</label>
+
+                <input type="checkbox" id="anglais" name="matieres" value="Anglais" class="matiere">
+                <label for="anglais">Anglais</label>
+
+                <input type="checkbox" id="info" name="matieres" value="Informatique" class="matiere" checked>
+                <label for="info">Informatique</label>
+
+                <input type="checkbox" id="compta" name="matieres" value="Comptabilité" class="matiere">
+                <label for="compta">Comptabilité</label>
+
+                <span class="erreur" id="erreurInterets"></span>
+
+              </fieldset>
+
+              <div class="champ">
+
+                <label for="heures">
+                  Heures disponibles par semaine :
+                  <span id="valeurHeures">3</span> h
+                </label>
+
+                <input type="range" id="heures" name="heures" min="0" max="10" value="3">
+
+              </div>
+
+              <div class="champ">
+
+                <label for="seances">Nombre de séances souhaitées par mois</label>
+
+                <input type="number" id="seances" name="seances" min="1" max="20" value="4">
+
+              </div>
+
+              <div class="champ">
+
+                <label for="message">Présente-toi en quelques mots *</label>
+
+                <textarea id="message" name="message" rows="4" cols="40"
+                  placeholder="Ex : J'adore expliquer les maths avec des exemples"></textarea>
+
+                <span class="erreur" id="erreurMessage"></span>
+
+              </div>
+
+            </fieldset>
+
+
+            <!-- PARTIE 3 : SECURITE -->
+
+            <fieldset>
+
+              <legend>3. Sécurité</legend>
+
+              <div class="champ">
+
+                <label for="mdp">Mot de passe *</label>
+
+                <input type="password" id="mdp" name="mdp"
+                  placeholder="Au moins 6 caractères" minlength="6" required>
+
+                <span class="erreur" id="erreurMdp"></span>
+
+              </div>
+
+              <div class="champ">
+
+                <label for="mdp2">Confirmer le mot de passe *</label>
+
+                <input type="password" id="mdp2" name="mdp2" required>
+
+                <span class="erreur" id="erreurMdp2"></span>
+
+              </div>
+
+              <div class="champ">
+
+                <input type="checkbox" id="engagement" name="engagement" required>
+
+                <label for="engagement">
+                  Je m'engage à respecter mes séances
+                  (être à l'heure, prévenir si j'annule).
+                </label>
+
+                <span class="erreur" id="erreurEngagement"></span>
+
+              </div>
+
+            </fieldset>
+
+
+            <!-- MESSAGE GENERAL -->
+
+            <p id="messageErreur" class="rouge"></p>
+
+
+            <!-- BOUTONS -->
+
+            <button type="submit">Créer mon compte</button>
+
+            <button type="reset">Recommencer</button>
+
+          </form>
+
+        </section>
+        </div>
+    </main>
+
+    <!-- ===== Partie commune : pied de page ===== -->
+    <footer>
+        <p>&copy; 2026 BanqueDuTemps — Projet Programmation Web, ESEN Manouba</p>
+        <p>Nous écrire : <a href="mailto:contact@banquedutemps.tn">contact@banquedutemps.tn</a></p>
+        <p id="date">Nous sommes le …</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon compte — BanqueDuTemps</title>
+    <link rel="stylesheet" href="css/style.css">
+     <script src="js/script.js" defer></script>
+
+</head>
+<body>
+
+    <!-- ===== Partie commune : en-tête (identique sur les 5 pages) ===== -->
+    <header>
+        <a href="index.html" id="logo"><img src="images/logo1.png.webp" alt="Logo sablier BanqueDuTemps" title="BanqueDuTemps">Banque<strong>Du</strong>Temps</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="seances.html">Séances</a></li>
+                <li><a href="tuteurs.html">Tuteurs</a></li>
+                <li><a href="compte.html" class="actif">Mon compte</a></li>
+                <li><a href="connexion.html" class="bouton-nav">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="compte">
+        <!-- ===== Partie Mon compte (P4) ===== -->
+        <h1>⏳ Mon compte d'heures</h1>
+        <p id="resume">Titulaire : <strong>Wiem</strong> · Solde : <strong id="soldeResume">3 h</strong> · Heures données : 11 h</p>
+
+        <section>
+            <h2>Mon solde</h2>
+            <p id="solde">3 h</p>
+            <meter id="jaugeSolde" min="0" max="20" low="2" optimum="10" value="3">3 h sur 20</meter>
+        </section>
+
+        <section>
+            <h2>Vers le badge 🏅 Top tuteur</h2>
+            <p>11 h données sur 20</p>
+            <progress id="barreBadge" max="20" value="11">11 sur 20</progress>
+            <p>Encore 9 h pour le badge.</p>
+        </section>
+
+        <section>
+            <h2>Simuler une séance</h2>
+            <input type="button" id="btnDonner" value="🎁 J'ai donné 1 h">
+            <input type="button" id="btnRecevoir" value="📚 J'ai reçu 1 h">
+        </section>
+
+        <section>
+            <h2>Historique</h2>
+            <table>
+                <caption>Mes dernières séances</caption>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Séance</th>
+                        <th>Type</th>
+                        <th>Heures</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20/11/2026</td>
+                        <td>Statistiques avec Sarra</td>
+                        <td>Reçue</td>
+                        <td>-2 h</td>
+                    </tr>
+                    <tr>
+                        <td>24/11/2026</td>
+                        <td>Excel pour Amine</td>
+                        <td>Donnée</td>
+                        <td>+1 h</td>
+                    </tr>
+                    <tr>
+                        <td>27/11/2026</td>
+                        <td>Marketing pour Nour</td>
+                        <td>Donnée</td>
+                        <td>+2 h</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Bonus de bienvenue inclus</td>
+                        <td>+2 h</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    
+    </main>
+
+    <!-- ===== Partie commune : pied de page ===== -->
+    <footer>
+        <p>&copy; 2026 BanqueDuTemps — Projet Programmation Web, ESEN Manouba</p>
+        <p>Nous écrire : <a href="mailto:contact@banquedutemps.tn">contact@banquedutemps.tn</a></p>
+        <p id="date">Nous sommes le …</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
