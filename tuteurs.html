@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos tuteurs — BanqueDuTemps</title>
+    <link rel="stylesheet" href="css/style.css">
+     <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== Partie commune : en-tête (identique sur les 5 pages) ===== -->
+    <header>
+        <a href="index.html" id="logo"><img src="images/logo1.png.webp" alt="Logo sablier BanqueDuTemps" title="BanqueDuTemps">Banque<strong>Du</strong>Temps</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="seances.html">Séances</a></li>
+                <li><a href="tuteurs.html" class="actif">Tuteurs</a></li>
+                <li><a href="compte.html">Mon compte</a></li>
+                <li><a href="connexion.html" class="bouton-nav">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="tuteurs">
+    <!-- ===== Partie Tuteurs (P2) ===== -->
+
+    <h1>🌟 Nos tuteurs</h1>
+
+    <p>
+      Découvrez nos étudiants tuteurs et leurs compétences.
+      Choisissez un tuteur pour apprendre et partager vos connaissances.
+    </p>
+
+    <section class="grille">
+
+      <!-- Carte de Sarra -->
+      <article class="carte">
+    <img src="images/fille1.png.webp"
+         alt="Avatar de Sarra B."
+         class="avatar">
+
+    <h2>Sarra B.</h2>
+    <p class="matieres">Statistiques · Excel</p>
+
+    <p class="note">Note : 4.5/5</p>
+
+    <meter value="4.5" min="0" max="5" low="2.5" high="4" optimum="5"></meter>
+
+    <p class="heures">⏳ 24 h données</p>
+
+    <label for="note-sarra">Donner une note :</label>
+
+    <select id="note-sarra">
+        <option value="5">5 étoiles</option>
+        <option value="4">4 étoiles</option>
+        <option value="3">3 étoiles</option>
+        <option value="2">2 étoiles</option>
+        <option value="1">1 étoile</option>
+    </select>
+
+    <button>Noter ⭐</button>
+</article>
+
+      <!-- Carte de Ahmed -->
+      <article class="carte">
+        <img src="images/garcon1.png.webp"
+             alt="Avatar de Ahmed K."
+             class="avatar">
+
+        <h2>Ahmed K.</h2>
+        <p class="matieres">Maths · Algorithmique</p>
+        <p class="note">Note : 4.8/5</p>
+        <meter value="4.8" min="0" max="5" low="2.5" high="4" optimum="5"></meter>
+        <p class="heures">⏳ 31 h données</p>
+
+        <label for="note-ahmed">Donner une note :</label>
+        <select id="note-ahmed">
+          <option value="5">5 étoiles</option>
+          <option value="4">4 étoiles</option>
+          <option value="3">3 étoiles</option>
+          <option value="2">2 étoiles</option>
+          <option value="1">1 étoile</option>
+        </select>
+
+        <button>Noter ⭐</button>
+      </article>
+
+      <!-- Carte de Malek -->
+      <article class="carte">
+        <img src="images/garcon2.png.webp"
+             alt="Avatar de Malek H."
+             class="avatar">
+
+        <h2>Malek H.</h2>
+        <p class="matieres">Anglais · Communication</p>
+        <p class="note">Note : 4.2/5</p>
+        <meter value="4.2" min="0" max="5" low="2.5" high="4" optimum="5"></meter>
+        <p class="heures">⏳ 12 h données</p>
+
+        <label for="note-malek">Donner une note :</label>
+        <select id="note-malek">
+          <option value="5">5 étoiles</option>
+          <option value="4">4 étoiles</option>
+          <option value="3">3 étoiles</option>
+          <option value="2">2 étoiles</option>
+          <option value="1">1 étoile</option>
+        </select>
+
+        <button>Noter ⭐</button>
+      </article>
+
+      <!-- Carte de Rim -->
+      <article class="carte">
+        <img src="images/fille2.png.webp"
+             alt="Avatar de Rim T."
+             class="avatar">
+
+        <h2>Rim T.</h2>
+        <p class="matieres">Comptabilité · Gestion</p>
+        <p class="note">Note : 4.6/5</p>
+        <meter value="4.6" min="0" max="5" low="2.5" high="4" optimum="5"></meter>
+        <p class="heures">⏳ 18 h données</p>
+
+        <label for="note-rim">Donner une note :</label>
+        <select id="note-rim">
+          <option value="5">5 étoiles</option>
+          <option value="4">4 étoiles</option>
+          <option value="3">3 étoiles</option>
+          <option value="2">2 étoiles</option>
+          <option value="1">1 étoile</option>
+        </select>
+
+        <button>Noter ⭐</button>
+      </article>
+
+    </section>
+
+  
+    </main>
+
+    <!-- ===== Partie commune : pied de page ===== -->
+    <footer>
+        <p>&copy; 2026 BanqueDuTemps — Projet Programmation Web, ESEN Manouba</p>
+        <p>Nous écrire : <a href="mailto:contact@banquedutemps.tn">contact@banquedutemps.tn</a></p>
+        <p id="date">Nous sommes le …</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
