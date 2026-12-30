@@ -6,7 +6,7 @@ BanqueDuTemps : une banque du temps pour les étudiants de l'ESEN Manouba. On é
 
 ## Lien du site en ligne
 
-À COMPLÉTER : https://github.com/linahmida/projet-web-equipe43.git
+À COMPLÉTER : 
 
 ## Membres de l'équipe
 
